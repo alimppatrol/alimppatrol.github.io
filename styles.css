@@ -1,0 +1,361 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #1c1c1e;
+    color: white; /* Цвет текста */
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #2c2c2e; /* Цвет фона заголовка */
+    text-align: center; /* Выравнивание текста по центру */
+    padding: 20px; /* Внутренний отступ */
+}
+
+nav ul {
+    list-style: none; /* Убираем маркеры списка */
+    padding: 0; /* Убираем внутренние отступы */
+}
+
+nav ul li {
+    margin: 10px 0; /* Отступы между элементами списка */
+}
+
+nav a {
+    color: #00bfff; /* Цвет ссылок */
+    text-decoration: none; /* Убираем подчеркивание */
+    font-weight: bold; /* Жирный текст */
+}
+
+nav a:hover {
+    text-decoration: underline; /* Подчеркивающий эффект при наведении */
+}
+
+main {
+    max-width: 800px; /* Максимальная ширина блока основного контента */
+    margin: 20px auto; /* Выравнивание по центру */
+    padding: 20px; /* Внутренний отступ */
+    background-color: #2c2c2e; /* Цвет фона основного контента */
+    border-radius: 8px; /* Закругленные углы */
+    box-shadow: 0 2px 10px rgba(0,0,0,0.5); /* Тень для эффекта */
+}
+
+h1, h2 {
+    margin-bottom: 10px; /* Отступ снизу */
+}
+
+.buttons {
+    margin: 20px 0; /* Отступ сверху и снизу */
+}
+
+.buttons li {
+    list-style: none; /* Убираем маркеры списка */
+}
+
+.buttons a {
+    display: inline-block; /* Возможность использовать отступы и размеры */
+    background-color: #673ab7; /* Цвет кнопки */
+    color: white; /* Цвет текста на кнопке */
+    padding: 10px 15px; /* Внутренние отступы */
+    border-radius: 5px; /* Закругленные углы */
+    text-decoration: none; /* Убираем подчеркивание */
+    transition: background-color 0.3s; /* Плавный переход цвета при наведении */
+}
+
+.buttons a:hover {
+    background-color: #5e35b1; /* Цвет кнопки при наведении */
+}
+
+footer {
+    text-align: center; /* Выравнивание текста по центру */
+    padding: 10px; /* Внутренний отступ */
+    background-color: #2c2c2e; /* Цвет фона подвала */
+}
+
+main {
+    max-width: 800px; /* Максимальная ширина блока основного контента */
+    margin: 20px auto; /* Выравнивание по центру */
+    padding: 20px; /* Внутренний отступ */
+    background-color: #2c2c2e; /* Цвет фона основного контента */
+    border-radius: 8px; /* Закругленные углы */
+    box-shadow: 0 2px 10px rgba(0,0,0,0.5); /* Тень для эффекта */
+    animation: fadeIn 0.6s ease-in-out; /* Анимация при загрузке */
+}
+
+.buttons a:hover {
+    background-color: #5e35b1; /* Цвет кнопки при наведении */
+    transform: scale(1.05); /* Увеличение размера кнопки при наведении */
+    transition: background-color 0.3s, transform 0.2s; /* Плавный переход для цвета и трансформации */
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #1c1c1e;
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #2c2c2e;
+    text-align: center;
+    padding: 20px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    margin: 10px 0;
+}
+
+nav a {
+    color: #00bfff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+main {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #2c2c2e;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+h1, h2 {
+    margin-bottom: 10px;
+}
+
+.buttons {
+    margin: 20px 0;
+}
+
+.buttons li {
+    list-style: none;
+}
+
+.buttons a {
+    display: inline-block;
+    background-color: #673ab7;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.buttons a:hover {
+    background-color: #5e35b1;
+    transform: scale(1.05);
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #2c2c2e;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #1c1c1e;
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #2c2c2e;
+    text-align: center;
+    padding: 20px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    margin: 10px 0;
+}
+
+nav a {
+    color: #00bfff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+main {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #2c2c2e;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+h1, h2 {
+    margin-bottom: 10px;
+}
+
+.buttons {
+    margin: 20px 0;
+}
+
+.buttons li {
+    list-style: none;
+}
+
+.buttons a {
+    display: inline-block;
+    background-color: #673ab7;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.buttons a:hover {
+    background-color: #5e35b1;
+    transform: scale(1.05);
+}
+
+.buttons a:active {
+    transform: scale(0.95); /* Уменьшение размера кнопки при нажатии */
+    transition: transform 0.1s; /* Быстрый переход для уменьшения */
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #2c2c2e;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #1c1c1e;
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #2c2c2e;
+    text-align: center;
+    padding: 20px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    margin: 10px 0;
+}
+
+nav a {
+    color: #00bfff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+main {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #2c2c2e;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+h1, h2 {
+    margin-bottom: 10px;
+}
+
+.buttons {
+    margin: 20px 0;
+}
+
+.buttons li {
+    list-style: none;
+}
+
+.buttons a {
+    display: inline-block;
+    background-color: #673ab7;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background-color 0.3s, transform 0.2s, box-shadow 0.2s; /* Transition for background-color, transform, and box-shadow */
+}
+
+.buttons a:hover {
+    background-color: #5e35b1;
+    transform: scale(1.05); /* Enlarges the button on hover */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3); /* Adds a shadow effect on hover */
+}
+
+.buttons a:active {
+    transform: scale(0.95); /* Shrinks the button when pressed */
+    transition: transform 0.1s; /* Quick transition for pressing effect */
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #2c2c2e;
+}
